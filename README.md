@@ -1,4 +1,3 @@
-Spotlight 🌿
 A full-stack mobile language-learning app built with Expo (React Native), Clerk, Stream, and PostHog — featuring onboarding, lessons, AI teacher practice, progress tracking, and analytics.
 
 ## Tech Stack
